@@ -1,8 +1,8 @@
 cask "unum" do
-  version "0.1.5"
-  sha256 "5f497459f4561cfb17d0a2fc11b06d209ff79820cdb5fc5028e2ec4dfda55802"
+  version "0.1.6"
+  sha256 "389daa2006627f89eec7cef0b7d360bd845daffade118fca6957102a7ecb9625"
 
-  url "https://github.com/tinyrack-net/unum/releases/download/v0.1.5/unum-0.1.5-darwin-arm64.dmg"
+  url "https://github.com/tinyrack-net/unum/releases/download/v0.1.6/unum-0.1.6-darwin-arm64.dmg"
   name "Unum"
   desc "Personal AI assistant with an optional local server"
   homepage "https://github.com/tinyrack-net/unum"
