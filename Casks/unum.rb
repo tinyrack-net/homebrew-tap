@@ -8,12 +8,11 @@ cask "unum" do
   homepage "https://github.com/tinyrack-net/unum"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "Unum.app"
 
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-w", "net.tinyrack.unum.distribution", "homebrew", "#{appdir}/Unum.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-w", "net.tinyrack.unum.distribution", "homebrew", "{{appdir}}/Unum.app"]
   end
 end
