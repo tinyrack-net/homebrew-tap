@@ -1,15 +1,15 @@
 class Unum < Formula
   desc "Personal AI assistant with an optional local server"
   homepage "https://github.com/tinyrack-net/unum"
-  version "0.1.8"
+  version "0.1.9"
 
   on_intel do
-    url "https://github.com/tinyrack-net/unum/releases/download/v0.1.8/unum-0.1.8-linux-amd64.AppImage", using: :nounzip
-    sha256 "ae86730312b2b10a893384ff634f943a7eaee430e77f45b9e8c6622c54d632d9"
+    url "https://github.com/tinyrack-net/unum/releases/download/v0.1.9/unum-0.1.9-linux-amd64.AppImage", using: :nounzip
+    sha256 "a1a04ad97c6a8d3f7dceb35fd66bd4c6dece5f6044c49bec547cd99d04f64a7f"
   end
   on_arm do
-    url "https://github.com/tinyrack-net/unum/releases/download/v0.1.8/unum-0.1.8-linux-arm64.AppImage", using: :nounzip
-    sha256 "7e6508167e4ef6957f4d9359a8164cd21391e0899315b5a7b89039db4c806514"
+    url "https://github.com/tinyrack-net/unum/releases/download/v0.1.9/unum-0.1.9-linux-arm64.AppImage", using: :nounzip
+    sha256 "4c23175ff2bd4130d2284c9dc12406a098110a741182f38a34620e909acb3478"
   end
 
   depends_on :linux
