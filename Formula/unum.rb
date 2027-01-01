@@ -1,15 +1,15 @@
 class Unum < Formula
-  desc "Personal AI assistant with an optional local server"
+  desc "Personal AI assistant with an optional local execution environment"
   homepage "https://github.com/tinyrack-net/unum"
-  version "0.1.47"
+  version "0.1.48"
 
   on_intel do
-    url "https://github.com/tinyrack-net/unum/releases/download/v0.1.47/unum-0.1.47-linux-amd64.AppImage", using: :nounzip
-    sha256 "d4d9842a5d41b4f5f74c0a15f14d17afab1df08edd0162bb2d7df12f36eb1907"
+    url "https://github.com/tinyrack-net/unum/releases/download/v0.1.48/unum-0.1.48-linux-amd64.AppImage", using: :nounzip
+    sha256 "ea803b9cc5b0a2dfe12bf7361c2b4df6faabdaf4b75c8465eed747efbd0fafea"
   end
   on_arm do
-    url "https://github.com/tinyrack-net/unum/releases/download/v0.1.47/unum-0.1.47-linux-arm64.AppImage", using: :nounzip
-    sha256 "4d3c431f7307ba121ea4c8301875de9b27fd1e5cfec1e7aced01b09879808db4"
+    url "https://github.com/tinyrack-net/unum/releases/download/v0.1.48/unum-0.1.48-linux-arm64.AppImage", using: :nounzip
+    sha256 "56f0de48c453a88609930ffdc8078f7e43f7bcc4620396ca775e9fa425b66bca"
   end
 
   depends_on :linux
@@ -27,8 +27,7 @@ class Unum < Formula
   end
 
   test do
-    assert_path_exists libexec/"web/index.html"
-    system libexec/"unum-server", "--version"
+    assert_path_exists bin/"unum"
     system libexec/"envd", "--version"
   end
 end
